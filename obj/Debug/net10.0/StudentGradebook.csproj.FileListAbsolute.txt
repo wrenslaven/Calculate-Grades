@@ -1,0 +1,14 @@
+C:\Users\wrens\Documents\Projects\StudentGradebook\bin\Debug\net10.0\StudentGradebook.exe
+C:\Users\wrens\Documents\Projects\StudentGradebook\bin\Debug\net10.0\StudentGradebook.deps.json
+C:\Users\wrens\Documents\Projects\StudentGradebook\bin\Debug\net10.0\StudentGradebook.runtimeconfig.json
+C:\Users\wrens\Documents\Projects\StudentGradebook\bin\Debug\net10.0\StudentGradebook.dll
+C:\Users\wrens\Documents\Projects\StudentGradebook\bin\Debug\net10.0\StudentGradebook.pdb
+C:\Users\wrens\Documents\Projects\StudentGradebook\obj\Debug\net10.0\StudentGradebook.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wrens\Documents\Projects\StudentGradebook\obj\Debug\net10.0\StudentGradebook.AssemblyInfoInputs.cache
+C:\Users\wrens\Documents\Projects\StudentGradebook\obj\Debug\net10.0\StudentGradebook.AssemblyInfo.cs
+C:\Users\wrens\Documents\Projects\StudentGradebook\obj\Debug\net10.0\StudentGradebook.csproj.CoreCompileInputs.cache
+C:\Users\wrens\Documents\Projects\StudentGradebook\obj\Debug\net10.0\StudentGradebook.dll
+C:\Users\wrens\Documents\Projects\StudentGradebook\obj\Debug\net10.0\refint\StudentGradebook.dll
+C:\Users\wrens\Documents\Projects\StudentGradebook\obj\Debug\net10.0\StudentGradebook.pdb
+C:\Users\wrens\Documents\Projects\StudentGradebook\obj\Debug\net10.0\StudentGradebook.genruntimeconfig.cache
+C:\Users\wrens\Documents\Projects\StudentGradebook\obj\Debug\net10.0\ref\StudentGradebook.dll
